@@ -1,0 +1,29 @@
+# Ignore sensitive files
+config.php
+.env
+*.log
+
+# Ignore uploaded product images (optional - remove if you want to include them)
+products/images/*
+uploads/*
+
+# Keep directory structure
+!products/images/.gitkeep
+!uploads/.gitkeep
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.sublime-*
+*.swp
+*.swo
+
+# Ignore temporary files
+*.tmp
+*.bak
+*~

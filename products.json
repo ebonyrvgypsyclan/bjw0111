@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Retro Fashion Tree of Life Pendant",
+    "price": 8.00,
+    "description": "A mystical pendant inspired by the Tree of Life, symbolizing legacy and transformation.",
+    "dimensions": "2in x 2in",
+    "color": "Silver",
+    "category": "Jewelry",
+    "image": "products/images/tree-pendant-1.png",
+    "link": "products/product.php?id=retro-fashion-tree-of-life-pendant"
+  },
+  {
+    "name": "Sankofa Legacy Guidebook",
+    "price": 15.00,
+    "description": "An illustrated guidebook featuring Sankofa wisdom, designed for roadschooling families to preserve and celebrate legacy.",
+    "dimensions": "8.5in x 11in",
+    "color": "Full Color Print",
+    "category": "Guides",
+    "image": "products/images/sankofa-guide.png",
+    "link": "products/product.php?id=sankofa-legacy-guidebook"
+  }
+]
